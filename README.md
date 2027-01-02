@@ -14,6 +14,7 @@ Original and edited photos by Nimna Niwarthana, mostly taken in Sri Lanka. The w
 | --- | --- |
 | `20200601_190309.jpg` | As the phone saved it. The name is the capture time. |
 | `20200601_190309-edited.jpg` | An edited version of it |
+| `20210302_204623-edited-without-names.jpg` | The edited version before names were written on it |
 | `20200606_012214-stacked-edited.png` | Many frames of one video averaged into one picture, then sharpened |
 | `20200606_012214-single-frame.png` | One frame of that video, enlarged to the same size |
 | `...---frame-at-15m42s.png` | A frame saved from a longer video |
